@@ -1,0 +1,215 @@
+{
+  "version": "3.4",
+  "checkedAt": "2026-12-07",
+  "stages": [
+    {
+      "id": "stage-01",
+      "name": "従者と私兵",
+      "discIds": [
+        "disc-844496",
+        "disc-844495"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "official-3.4"
+      ]
+    },
+    {
+      "id": "stage-02",
+      "name": "背骨と鉤爪",
+      "discIds": [
+        "disc-798228",
+        "disc-798229"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages",
+        "wiki-stages"
+      ]
+    },
+    {
+      "id": "stage-03",
+      "name": "パイロット＆アーマード",
+      "discIds": [
+        "disc-787757",
+        "disc-787758"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-04",
+      "name": "蛟竜と戦車",
+      "discIds": [
+        "disc-769857",
+        "disc-769858"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-05",
+      "name": "幻惑と鉄壁",
+      "discIds": [
+        "disc-750964",
+        "disc-750965"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-06",
+      "name": "鉄則と暴挙",
+      "discIds": [
+        "disc-714913",
+        "disc-714914"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-07",
+      "name": "口撃と剣戟",
+      "discIds": [
+        "disc-690907",
+        "disc-690908"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-08",
+      "name": "遊侠と護衛",
+      "discIds": [
+        "disc-672452",
+        "disc-672453"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-09",
+      "name": "モンスター・デュエット",
+      "discIds": [
+        "disc-657082",
+        "disc-657083"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-10",
+      "name": "狩人と凶獣",
+      "discIds": [
+        "disc-639472",
+        "disc-639471"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-11",
+      "name": "高塔と巨砲",
+      "discIds": [
+        "disc-620447",
+        "disc-620452"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-12",
+      "name": "狂人と追従者",
+      "discIds": [
+        "disc-620448",
+        "disc-620453"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-13",
+      "name": "狩人と忠犬",
+      "discIds": [
+        "disc-620449",
+        "disc-620455"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-14",
+      "name": "鋭牙と鈍斧",
+      "discIds": [
+        "disc-620450",
+        "disc-620456"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-15",
+      "name": "悪拳と凶銃",
+      "discIds": [
+        "disc-620451",
+        "disc-620457"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": "stage-16",
+      "name": "怪獣と怪客",
+      "discIds": [
+        "disc-620454",
+        "disc-620458"
+      ],
+      "nameVerified": true,
+      "note": "",
+      "sourceIds": [
+        "stages"
+      ]
+    }
+  ]
+}

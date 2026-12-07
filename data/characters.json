@@ -1,0 +1,805 @@
+{
+  "version": "3.4",
+  "checkedAt": "2026-12-07",
+  "characters": [
+    {
+      "id": "sunbringer",
+      "name": "サンブリンガー",
+      "aliases": [
+        "エルダ",
+        "リンドヴェルヌ",
+        "ドラキナ"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/sunbringer.webp",
+      "source": "https://wikiwiki.jp/zenless/サンブリンガー",
+      "status": "released",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "robin",
+      "name": "ロビン",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/robin.webp",
+      "source": "https://wikiwiki.jp/zenless/ロビン",
+      "status": "released",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "severian",
+      "name": "セヴェリアン・ローウェル",
+      "aliases": [
+        "セヴェリアン"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/severian.webp",
+      "source": "https://wikiwiki.jp/zenless/セヴェリアン",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/セヴェリアン",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "phoenix",
+      "name": "フィオニー・レファエラ",
+      "aliases": [
+        "フィオニー"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/phoenix.webp",
+      "source": "https://wikiwiki.jp/zenless/フィオニー",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/フィオニー",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "roxy",
+      "name": "ロクシー・イフリータ・プライス",
+      "aliases": [
+        "ロクシー"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/roxy.webp",
+      "source": "https://wikiwiki.jp/zenless/ロクシー",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/ロクシー",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "claret",
+      "name": "クラレッタ・フリンツ",
+      "aliases": [
+        "クラレッタ"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/claret.webp",
+      "source": "https://wikiwiki.jp/zenless/クラレッタ",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/クラレッタ",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "sigrid",
+      "name": "シグリッド・ドゥ・ラズール",
+      "aliases": [
+        "シグリッド"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/sigrid.webp",
+      "source": "https://wikiwiki.jp/zenless/シグリッド",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/シグリッド",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "remielle",
+      "name": "レミエール・ダン",
+      "aliases": [
+        "レミエール"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/remielle.webp",
+      "source": "https://wikiwiki.jp/zenless/レミエール",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/レミエール",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "norma",
+      "name": "ノルムー・ホローウェル",
+      "aliases": [
+        "ノルムー"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/norma.webp",
+      "source": "https://wikiwiki.jp/zenless/ノルムー",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/ノルムー",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "pyrois",
+      "name": "ピュロイス",
+      "aliases": [],
+      "rarity": "∞",
+      "image": "assets/characters/pyrois.webp",
+      "source": "https://wikiwiki.jp/zenless/ピュロイス",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/ピュロイス",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "velina",
+      "name": "ヴェリナ・エガード",
+      "aliases": [
+        "ヴェリナ"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/velina.webp",
+      "source": "https://wikiwiki.jp/zenless/ヴェリナ",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/ヴェリナ",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "starlight-billy",
+      "name": "スターライト・ビリー",
+      "aliases": [
+        "スターライトビリー"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/starlight-billy.webp",
+      "source": "https://wikiwiki.jp/zenless/スターライト・ビリー",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/スターライト・ビリー",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "promeia",
+      "name": "プロメイア",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/promeia.webp",
+      "source": "https://wikiwiki.jp/zenless/プロメイア",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/760627",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "cissia",
+      "name": "シーシィア",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/cissia.webp",
+      "source": "https://wikiwiki.jp/zenless/シーシィア",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/760629",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "nangong-yu",
+      "name": "南宮羽",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/nangong-yu.webp",
+      "source": "https://wikiwiki.jp/zenless/南宮羽",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/758209",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "aria",
+      "name": "アリア",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/aria.webp",
+      "source": "https://wikiwiki.jp/zenless/アリア",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/754122",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "sunna",
+      "name": "千夏",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/sunna.webp",
+      "source": "https://wikiwiki.jp/zenless/千夏",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/754094",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "zhao",
+      "name": "照",
+      "aliases": [
+        "ザオ"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/zhao.webp",
+      "source": "https://wikiwiki.jp/zenless/照",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/682685",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "ye-shunguang",
+      "name": "葉瞬光",
+      "aliases": [
+        "瞬光"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/ye-shunguang.webp",
+      "source": "https://wikiwiki.jp/zenless/葉瞬光",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/682698",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "banyue",
+      "name": "盤岳",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/banyue.webp",
+      "source": "https://wikiwiki.jp/zenless/盤岳",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/723895",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "dialyn",
+      "name": "ダイアリン",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/dialyn.webp",
+      "source": "https://wikiwiki.jp/zenless/ダイアリン",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/723896",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "yidhari",
+      "name": "イドリー",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/yidhari.webp",
+      "source": "https://wikiwiki.jp/zenless/イドリー",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/712545",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "lucia",
+      "name": "リュシア",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/lucia.webp",
+      "source": "https://wikiwiki.jp/zenless/リュシア",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/712532",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "orphie-magus",
+      "name": "オルペウス＆「鬼火」",
+      "aliases": [
+        "オルペウス"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/orphie-magus.webp",
+      "source": "https://wikiwiki.jp/zenless/オルペウス＆「鬼火」",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/695654",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "seed",
+      "name": "シード",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/seed.webp",
+      "source": "https://wikiwiki.jp/zenless/「シード」",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/682594",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "alice",
+      "name": "アリス・タイムフィールド",
+      "aliases": [
+        "アリス"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/alice.webp",
+      "source": "https://wikiwiki.jp/zenless/アリス",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/アリス",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "yuzuha",
+      "name": "浮波柚葉",
+      "aliases": [
+        "柚葉"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/yuzuha.webp",
+      "source": "https://wikiwiki.jp/zenless/浮波柚葉",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/682694",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "ju-fufu",
+      "name": "橘福福",
+      "aliases": [
+        "フーフー"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/ju-fufu.webp",
+      "source": "https://wikiwiki.jp/zenless/橘福福",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/676195",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "yixuan",
+      "name": "儀玄",
+      "aliases": [
+        "イーシェン"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/yixuan.webp",
+      "source": "https://wikiwiki.jp/zenless/儀玄",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/儀玄",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "hugo",
+      "name": "ヒューゴ・ヴラド",
+      "aliases": [
+        "ヒューゴ"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/hugo.webp",
+      "source": "https://wikiwiki.jp/zenless/ヒューゴ",
+      "status": "released",
+      "nameSource": "https://wiki.hoyolab.com/pc/zzz/entry/707?lang=ja-jp",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "vivian",
+      "name": "ビビアン・バンシー",
+      "aliases": [
+        "ビビアン"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/vivian.webp",
+      "source": "https://wikiwiki.jp/zenless/ビビアン",
+      "status": "released",
+      "nameSource": "https://wikiwiki.jp/zenless/ビビアン",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "trigger",
+      "name": "トリガー",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/trigger.webp",
+      "source": "https://wikiwiki.jp/zenless/「トリガー」",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/665774",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "soldier-0-anby",
+      "name": "0号・アンビー",
+      "aliases": [
+        "0号アンビー"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/soldier-0-anby.webp",
+      "source": "https://wikiwiki.jp/zenless/0号・アンビー",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/665676",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "evelyn",
+      "name": "イヴリン・シェヴァリエ",
+      "aliases": [
+        "イヴリン"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/evelyn.webp",
+      "source": "https://wikiwiki.jp/zenless/イヴリン",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/658501",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "astra-yao",
+      "name": "アストラ・ヤオ",
+      "aliases": [
+        "アストラ"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/astra-yao.webp",
+      "source": "https://wikiwiki.jp/zenless/アストラ",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/658087",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "harumasa",
+      "name": "浅羽悠真",
+      "aliases": [
+        "悠真"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/harumasa.webp",
+      "source": "https://wikiwiki.jp/zenless/浅羽悠真",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/651182",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "miyabi",
+      "name": "星見雅",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/miyabi.webp",
+      "source": "https://wikiwiki.jp/zenless/星見雅",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/619923",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "lighter",
+      "name": "ライト",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/lighter.webp",
+      "source": "https://wikiwiki.jp/zenless/ライト",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/640274",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "yanagi",
+      "name": "月城柳",
+      "aliases": [
+        "柳"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/yanagi.webp",
+      "source": "https://wikiwiki.jp/zenless/月城柳",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/640231",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "burnice",
+      "name": "バーニス・ホワイト",
+      "aliases": [
+        "バーニス"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/burnice.webp",
+      "source": "https://wikiwiki.jp/zenless/バーニス",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/632431",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "caesar",
+      "name": "キング・シーザー",
+      "aliases": [
+        "シーザー"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/caesar.webp",
+      "source": "https://wikiwiki.jp/zenless/シーザー",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/632404",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "jane",
+      "name": "ジェーン・ドゥ",
+      "aliases": [
+        "ジェーン"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/jane.webp",
+      "source": "https://wikiwiki.jp/zenless/ジェーン",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/625565",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "qingyi",
+      "name": "青衣",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/qingyi.webp",
+      "source": "https://wikiwiki.jp/zenless/青衣",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/623185",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "zhu-yuan",
+      "name": "朱鳶",
+      "aliases": [],
+      "rarity": "S",
+      "image": "assets/characters/zhu-yuan.webp",
+      "source": "https://wikiwiki.jp/zenless/朱鳶",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/609201",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "ellen",
+      "name": "エレン・ジョー",
+      "aliases": [
+        "エレン"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/ellen.webp",
+      "source": "https://wikiwiki.jp/zenless/エレン",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607800",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "nekomata",
+      "name": "猫宮又奈",
+      "aliases": [
+        "猫又"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/nekomata.webp",
+      "source": "https://wikiwiki.jp/zenless/猫又",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607805",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "koleda",
+      "name": "クレタ・ベロボーグ",
+      "aliases": [
+        "クレタ"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/koleda.webp",
+      "source": "https://wikiwiki.jp/zenless/クレタ",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607803",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "grace",
+      "name": "グレース・ハワード",
+      "aliases": [
+        "グレース"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/grace.webp",
+      "source": "https://wikiwiki.jp/zenless/グレース",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607801",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "soldier-11",
+      "name": "「11号」",
+      "aliases": [
+        "11号"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/soldier-11.webp",
+      "source": "https://wikiwiki.jp/zenless/「11号」",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607804",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "lycaon",
+      "name": "フォン・ライカン",
+      "aliases": [
+        "ライカン"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/lycaon.webp",
+      "source": "https://wikiwiki.jp/zenless/ライカン",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607802",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "rina",
+      "name": "アレクサンドリナ・セバスチャン",
+      "aliases": [
+        "リナ"
+      ],
+      "rarity": "S",
+      "image": "assets/characters/rina.webp",
+      "source": "https://wikiwiki.jp/zenless/リナ",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607799",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "manato",
+      "name": "狛野真斗",
+      "aliases": [],
+      "rarity": "A",
+      "image": "assets/characters/manato.webp",
+      "source": "https://wikiwiki.jp/zenless/狛野真斗",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/695655",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "pan-yinhu",
+      "name": "潘引壺",
+      "aliases": [
+        "パン"
+      ],
+      "rarity": "A",
+      "image": "assets/characters/pan-yinhu.webp",
+      "source": "https://wikiwiki.jp/zenless/潘引壺",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/682680",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "pulchra",
+      "name": "プルクラ",
+      "aliases": [],
+      "rarity": "A",
+      "image": "assets/characters/pulchra.webp",
+      "source": "https://wikiwiki.jp/zenless/プルクラ",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/665675",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "seth",
+      "name": "セス・ローウェル",
+      "aliases": [
+        "セス"
+      ],
+      "rarity": "A",
+      "image": "assets/characters/seth.webp",
+      "source": "https://wikiwiki.jp/zenless/セス",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/625560",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "piper",
+      "name": "パイパー・ウィール",
+      "aliases": [
+        "パイパー"
+      ],
+      "rarity": "A",
+      "image": "assets/characters/piper.webp",
+      "source": "https://wikiwiki.jp/zenless/パイパー",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/622469",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "lucy",
+      "name": "ルシアーナ・デ・モンテフィーノ",
+      "aliases": [
+        "ルーシー"
+      ],
+      "rarity": "A",
+      "image": "assets/characters/lucy.webp",
+      "source": "https://wikiwiki.jp/zenless/ルーシー",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/622470",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "anby",
+      "name": "アンビー・デマラ",
+      "aliases": [
+        "アンビー"
+      ],
+      "rarity": "A",
+      "image": "assets/characters/anby.webp",
+      "source": "https://wikiwiki.jp/zenless/アンビー",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607757",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "nicole",
+      "name": "ニコ・デマラ",
+      "aliases": [
+        "ニコ"
+      ],
+      "rarity": "A",
+      "image": "assets/characters/nicole.webp",
+      "source": "https://wikiwiki.jp/zenless/ニコ",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607758",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "billy",
+      "name": "ビリー・キッド",
+      "aliases": [
+        "ビリー"
+      ],
+      "rarity": "A",
+      "image": "assets/characters/billy.webp",
+      "source": "https://wikiwiki.jp/zenless/ビリー",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607806",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "corin",
+      "name": "カリン・ウィクス",
+      "aliases": [
+        "カリン"
+      ],
+      "rarity": "A",
+      "image": "assets/characters/corin.webp",
+      "source": "https://wikiwiki.jp/zenless/カリン",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607798",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "anton",
+      "name": "アンドー・イワノフ",
+      "aliases": [
+        "アンドー"
+      ],
+      "rarity": "A",
+      "image": "assets/characters/anton.webp",
+      "source": "https://wikiwiki.jp/zenless/アンドー",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607797",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "ben",
+      "name": "ベン・ビガー",
+      "aliases": [
+        "ベン"
+      ],
+      "rarity": "A",
+      "image": "assets/characters/ben.webp",
+      "source": "https://wikiwiki.jp/zenless/ベン",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607796",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "soukaku",
+      "name": "蒼角",
+      "aliases": [],
+      "rarity": "A",
+      "image": "assets/characters/soukaku.webp",
+      "source": "https://wikiwiki.jp/zenless/蒼角",
+      "status": "released",
+      "nameSource": "https://game8.jp/zenless/607795",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "カフカ",
+      "reason": "2026-12-07時点で入手可能な実装済みキャラクターに含めない。Ver.3.4後半の変調開始後に再確認。",
+      "source": "https://wikiwiki.jp/zenless/実装予定エージェント"
+    }
+  ]
+}

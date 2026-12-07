@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-12-07",
+  "sources": {
+    "agents": {
+      "url": "https://game8.jp/zenless/607445",
+      "checkedAt": "2026-12-07"
+    },
+    "wiki-agents": {
+      "url": "https://wikiwiki.jp/zenless/エージェント一覧",
+      "checkedAt": "2026-12-07"
+    },
+    "stages": {
+      "url": "https://game8.jp/zenless/611132",
+      "checkedAt": "2026-12-07"
+    },
+    "official-3.4": {
+      "url": "https://zenless.hoyoverse.com/m/ja-jp/news/167559",
+      "mirror": "https://steamcommunity.com/app/4162040?l=japanese",
+      "checkedAt": "2026-12-07"
+    },
+    "rules": {
+      "url": "https://wikiwiki.jp/zenless/ドライバディスク",
+      "checkedAt": "2026-12-07"
+    },
+    "portraits": {
+      "url": "https://signalsearch.moe/collection/",
+      "checkedAt": "2026-12-07"
+    },
+    "guidelines": {
+      "url": "https://www.hoyolab.com/article/30075725?lang=ja-jp",
+      "checkedAt": "2026-12-07",
+      "status": "公式HoYoLAB公開APIで日本語本文を確認済み。禁止事項4(2)に公式作品の直接二次利用の禁止あり。顔アイコン・ディスク画像の再配布許諾は確認できないため、公開用の許諾とは扱わない。",
+      "retrievalUrl": "https://bbs-api-os.hoyolab.com/community/post/wapi/getPostFull?post_id=30075725&lang=ja-jp",
+      "lastUpdated": "2024-06-20"
+    },
+    "image-host-terms": {
+      "url": "https://signalsearch.moe/privacy/",
+      "checkedAt": "2026-12-07",
+      "status": "プライバシーポリシーは画像再配布の許諾を与えるものではない。明示的な画像利用許諾は見つからなかった。"
+    },
+    "wiki-stages": {
+      "url": "https://wikiwiki.jp/zenless/区域防衛",
+      "checkedAt": "2026-12-07"
+    }
+  },
+  "notes": [
+    "Game8の「赤き翼の夜想曲」は公式告知ミラーの「紅き翼の夜想曲」へ統一。旧名は移行用別名として保持。",
+    "区域防衛は従来の定期掃討に相当。",
+    "カフカは発表済みだが現時点で入手可能ではないため選択対象外。",
+    "画像の公開・再配布許諾は取得できていない。静的ホスティング公開前に別途確認が必要。",
+    "Ver.3.1追加セットの正式ステージ名「背骨と鉤爪」を区域防衛Wikiで確認。"
+  ]
+}

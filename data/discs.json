@@ -1,0 +1,458 @@
+{
+  "version": "3.4",
+  "checkedAt": "2026-12-07",
+  "discs": [
+    {
+      "id": "disc-844496",
+      "name": "星の碑",
+      "aliases": [],
+      "image": "assets/discs/disc-844496.webp",
+      "source": "https://game8.jp/zenless/844496",
+      "effects": {
+        "two": "防御力+16%。",
+        "four": "会心率が12%上昇。炎属性の鋭撃ダメージでは、敵の防御力を16%無視する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/844496",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-844495",
+      "name": "紅き翼の夜想曲",
+      "aliases": [
+        "赤き翼の夜想曲"
+      ],
+      "image": "assets/discs/disc-844495.webp",
+      "source": "https://game8.jp/zenless/844495",
+      "effects": {
+        "two": "エネルギー自動回復+20%。",
+        "four": "会心ダメージが30%、攻撃のブレイク値が5%上昇。撃破の装備者が強化特殊スキルか連携スキルを使い、自身の会心率が50%以上なら、全員の鋭撃ダメージが8%上昇する。持続25秒、再発動で時間を更新。同じ効果はチーム内で重複しない。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/844495",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-798228",
+      "name": "棘まとう薔薇",
+      "aliases": [],
+      "image": "assets/discs/disc-798228.webp",
+      "source": "https://game8.jp/zenless/798228",
+      "effects": {
+        "two": "防御力+16%。",
+        "four": "与ダメージが15%上昇。開幕時の防御力が1000Pt以上なら会心率+8%、1800Pt以上なら+16%。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/798228",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-798229",
+      "name": "契る翼の運命",
+      "aliases": [],
+      "image": "assets/discs/disc-798229.webp",
+      "source": "https://game8.jp/zenless/798229",
+      "effects": {
+        "two": "異常マスタリー+30Pt。",
+        "four": "フィールドへの入場・操作メンバーへの交代から15秒間、異常マスタリー+50Pt。流明属性の装備者は状態異常ダメージも15%上昇する。操作メンバーでない間は、このバフが常時有効。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/798229",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-787757",
+      "name": "夜明けの紀行",
+      "aliases": [],
+      "image": "assets/discs/disc-787757.webp",
+      "source": "https://game8.jp/zenless/787757",
+      "effects": {
+        "two": "エーテル属性ダメージ+10%。",
+        "four": "エーテル属性の装備者は会心ダメージ+30%。強化特殊スキルか終結スキルを使うと、自身の攻撃力が30秒間10%上昇し、再発動で時間を更新する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/787757",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-787758",
+      "name": "風鳴りのサロン",
+      "aliases": [],
+      "image": "assets/discs/disc-787758.webp",
+      "source": "https://game8.jp/zenless/787758",
+      "effects": {
+        "two": "風属性ダメージ+10%。",
+        "four": "強化特殊スキルで異常マスタリー+25Pt（最大2重・40秒）。風化を発動すると、与ダメージが18%上昇する（40秒）。それぞれ再発動で持続時間を更新。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/787758",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-769857",
+      "name": "雪うさぎワンダーランド",
+      "aliases": [],
+      "image": "assets/discs/disc-769857.webp",
+      "source": "https://game8.jp/zenless/769857",
+      "effects": {
+        "two": "HP+10%。",
+        "four": "防護のエージェントが装備した場合に有効。装備者の強化特殊スキル、または味方のパリィ支援・回避支援で、全員の与ダメージが1重につき6%上昇する（最大3重・25秒）。重数は1重ずつ減り、増減時に持続時間を更新。同じパッシブ効果は重複しない。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/769857",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-769858",
+      "name": "獄中の手記",
+      "aliases": [],
+      "image": "assets/discs/disc-769858.webp",
+      "source": "https://game8.jp/zenless/769858",
+      "effects": {
+        "two": "氷属性ダメージ+10%。",
+        "four": "狂咲を発動すると異常マスタリー+48Pt（30秒）。凍結を発動すると状態異常ダメージと混沌ダメージが16%上昇する（30秒）。それぞれ再発動で持続時間を更新。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/769858",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-750964",
+      "name": "流光のアリア",
+      "aliases": [],
+      "image": "assets/discs/disc-750964.webp",
+      "source": "https://game8.jp/zenless/750964",
+      "effects": {
+        "two": "エーテル属性ダメージ+10%。",
+        "four": "通常攻撃が敵に当たると異常マスタリー+36Pt（8秒）。敵がブレイクすると、装備者の与ダメージが25%上昇する（18秒）。各効果は再発動で持続時間を更新。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/750964",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-750965",
+      "name": "純白の行歌",
+      "aliases": [],
+      "image": "assets/discs/disc-750965.webp",
+      "source": "https://game8.jp/zenless/750965",
+      "effects": {
+        "two": "物理属性ダメージ+10%。",
+        "four": "エーテルベールの効果を受けている間は会心率+10%、終了後も15秒持続。強攻で装備した場合、ベールの発動・持続時間の延長により、さらに会心率+10%と攻撃力+10%を得る（30秒・再発動で時間更新）。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/750965",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-714913",
+      "name": "暁に咲く花",
+      "aliases": [],
+      "image": "assets/discs/disc-714913.webp",
+      "source": "https://game8.jp/zenless/714913",
+      "effects": {
+        "two": "『通常攻撃』の与ダメージ+15%。",
+        "four": "通常攻撃のダメージが20%上昇。強攻の装備者が強化特殊スキルか終結スキルを使うと、通常攻撃にさらに+20%（25秒）。再発動で持続時間を更新する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/714913",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-714914",
+      "name": "月光騎士の讃歌",
+      "aliases": [],
+      "image": "assets/discs/disc-714914.webp",
+      "source": "https://game8.jp/zenless/714914",
+      "effects": {
+        "two": "エネルギー自動回復+20%。",
+        "four": "支援の装備者が強化特殊スキルか終結スキルを使うと、メンバー全員の与ダメージが25秒間18%上昇する。再発動で時間を更新し、同じパッシブ効果は重複しない。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/714914",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-690907",
+      "name": "大山を統べる者",
+      "aliases": [],
+      "image": "assets/discs/disc-690907.webp",
+      "source": "https://game8.jp/zenless/690907",
+      "effects": {
+        "two": "攻撃の与えるブレイク値+6%。",
+        "four": "撃破の装備者が強化特殊スキルか連携スキルを使うと、全員の会心ダメージ+15%。装備者の会心率が50%以上なら、さらに+15%となる。持続15秒、再発動で時間更新。同じパッシブ効果は重複しない。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/690907",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-690908",
+      "name": "雲嶽は我に似たり",
+      "aliases": [],
+      "image": "assets/discs/disc-690908.webp",
+      "source": "https://game8.jp/zenless/690908",
+      "effects": {
+        "two": "HP+10%。",
+        "four": "強化特殊スキル・連携スキル・終結スキルの使用で会心率+4%を獲得（最大3重・15秒）。再発動で時間を更新。3重ある間は透徹ダメージも10%上昇する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/690908",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-672452",
+      "name": "「パエトーン」の歌",
+      "aliases": [
+        "パエトーンの歌"
+      ],
+      "image": "assets/discs/disc-672452.webp",
+      "source": "https://game8.jp/zenless/672452",
+      "effects": {
+        "two": "異常掌握+8%。",
+        "four": "いずれかのメンバーが強化特殊スキルを使うと、装備者の異常マスタリー+45Pt（8秒）。発動者が装備者以外の場合は、装備者のエーテル属性ダメージも25%上昇する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/672452",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-672453",
+      "name": "シャドウハーモニー",
+      "aliases": [],
+      "image": "assets/discs/disc-672453.webp",
+      "source": "https://game8.jp/zenless/672453",
+      "effects": {
+        "two": "『追加攻撃』と『ダッシュ攻撃』の与ダメージ+15%。",
+        "four": "追加攻撃またはダッシュ攻撃が命中し、そのダメージ属性が装備者の属性と一致すると1重獲得（1スキルにつき1回）。1重ごとに攻撃力+4%、会心率+4%。最大3重・15秒で、再発動すると時間を更新する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/672453",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-657082",
+      "name": "折枝の刀歌",
+      "aliases": [],
+      "image": "assets/discs/disc-657082.webp",
+      "source": "https://game8.jp/zenless/657082",
+      "effects": {
+        "two": "会心ダメージ+16%。",
+        "four": "異常掌握115Pt以上なら会心ダメージ+30%。味方が凍結を付与するか砕氷を発動すると、装備者の会心率が15秒間12%上昇する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/657082",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-657083",
+      "name": "静寂のアストラ",
+      "aliases": [],
+      "image": "assets/discs/disc-657083.webp",
+      "source": "https://game8.jp/zenless/657083",
+      "effects": {
+        "two": "攻撃力+10%。",
+        "four": "味方がクイック支援で出場すると、チームに天籟を1重付与（最大3重・15秒、再発動で時間更新）。1重につき、クイック支援で出たメンバーの与ダメージが8%上昇する。同じ効果はチーム内で重複しない。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/657083",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-639472",
+      "name": "プロト・パンク",
+      "aliases": [],
+      "image": "assets/discs/disc-639472.webp",
+      "source": "https://game8.jp/zenless/639472",
+      "effects": {
+        "two": "シールド生成量+15%。",
+        "four": "味方のパリィ支援・回避支援の発動で、チーム全体の与ダメージ+15%（10秒）。同じパッシブ効果は重複しない。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/639472",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-639471",
+      "name": "ケイオス・ジャズ",
+      "aliases": [],
+      "image": "assets/discs/disc-639471.webp",
+      "source": "https://game8.jp/zenless/639471",
+      "effects": {
+        "two": "異常マスタリー+30Pt。",
+        "four": "炎属性・電気属性のダメージが15%上昇。控えにいる間は、強化特殊スキルと支援攻撃のダメージも20%上昇する。出場後も5秒間持続し、この持ち越し効果は7.5秒に1回まで。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/639471",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620447",
+      "name": "ウッドペッカー・エレクトロ",
+      "aliases": [],
+      "image": "assets/discs/disc-620447.webp",
+      "source": "https://game8.jp/zenless/620447",
+      "effects": {
+        "two": "会心率+8%。",
+        "four": "通常攻撃・回避反撃・強化特殊スキルで敵に会心を出すと、攻撃力が9%上昇するバフをそれぞれ獲得する。各バフは6秒持続し、スキルの種類ごとに時間を管理する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620447",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620448",
+      "name": "パファー・エレクトロ",
+      "aliases": [],
+      "image": "assets/discs/disc-620448.webp",
+      "source": "https://game8.jp/zenless/620448",
+      "effects": {
+        "two": "貫通率+8%。",
+        "four": "終結スキルのダメージが20%上昇。終結スキルを使うと、攻撃力も12秒間15%上昇する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620448",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620449",
+      "name": "ショックスター・ディスコ",
+      "aliases": [],
+      "image": "assets/discs/disc-620449.webp",
+      "source": "https://game8.jp/zenless/620449",
+      "effects": {
+        "two": "衝撃力+6%。",
+        "four": "通常攻撃・ダッシュ攻撃・回避反撃による、メインターゲットへのブレイク値が20%上昇する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620449",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620450",
+      "name": "フリーダム・ブルース",
+      "aliases": [],
+      "image": "assets/discs/disc-620450.webp",
+      "source": "https://game8.jp/zenless/620450",
+      "effects": {
+        "two": "異常マスタリー+30Pt。",
+        "four": "強化特殊スキルが命中すると、装備者の属性に対応する状態異常蓄積耐性を敵から20%下げる（8秒）。同属性の効果は重複しない。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620450",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620451",
+      "name": "ホルモン・パンク",
+      "aliases": [],
+      "image": "assets/discs/disc-620451.webp",
+      "source": "https://game8.jp/zenless/620451",
+      "effects": {
+        "two": "攻撃力+10%。",
+        "four": "戦闘開始時または出場時、装備者の攻撃力が10秒間25%上昇する。発動は20秒に1回まで。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620451",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620452",
+      "name": "ソウル・ロック",
+      "aliases": [],
+      "image": "assets/discs/disc-620452.webp",
+      "source": "https://game8.jp/zenless/620452",
+      "effects": {
+        "two": "防御力+16%。",
+        "four": "敵の攻撃によってHPが減ると、2.5秒間の被ダメージが40%減少する。発動は15秒に1回まで。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620452",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620453",
+      "name": "炎獄のヘヴィメタル",
+      "aliases": [],
+      "image": "assets/discs/disc-620453.webp",
+      "source": "https://game8.jp/zenless/620453",
+      "effects": {
+        "two": "炎属性ダメージ+10%。",
+        "four": "熱傷中の敵に攻撃を当てると、会心率が8秒間28%上昇する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620453",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620454",
+      "name": "混沌のヘヴィメタル",
+      "aliases": [],
+      "image": "assets/discs/disc-620454.webp",
+      "source": "https://game8.jp/zenless/620454",
+      "effects": {
+        "two": "エーテル属性ダメージ+10%。",
+        "four": "会心ダメージが20%上昇。味方が侵蝕の追加ダメージを発生させると、会心ダメージにさらに+5.5%ずつ加算する（最大6重・8秒）。再発動で持続時間を更新する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620454",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620455",
+      "name": "霹靂のヘヴィメタル",
+      "aliases": [],
+      "image": "assets/discs/disc-620455.webp",
+      "source": "https://game8.jp/zenless/620455",
+      "effects": {
+        "two": "電気属性ダメージ+10%。",
+        "four": "フィールドに感電中の敵がいる間、装備者の攻撃力が28%上昇する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620455",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620456",
+      "name": "極地のヘヴィメタル",
+      "aliases": [],
+      "image": "assets/discs/disc-620456.webp",
+      "source": "https://game8.jp/zenless/620456",
+      "effects": {
+        "two": "氷属性ダメージ+10%。",
+        "four": "通常攻撃とダッシュ攻撃のダメージが20%上昇。味方が凍結を付与するか砕氷を発動すると、さらに+20%（12秒）を得る。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620456",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620457",
+      "name": "獣牙のヘヴィメタル",
+      "aliases": [],
+      "image": "assets/discs/disc-620457.webp",
+      "source": "https://game8.jp/zenless/620457",
+      "effects": {
+        "two": "物理属性ダメージ+10%。",
+        "four": "味方が敵に強撃を付与すると、その対象に装備者が与えるダメージが12秒間35%上昇する。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620457",
+        "summary": true
+      }
+    },
+    {
+      "id": "disc-620458",
+      "name": "スイング・ジャズ",
+      "aliases": [],
+      "image": "assets/discs/disc-620458.webp",
+      "source": "https://game8.jp/zenless/620458",
+      "effects": {
+        "two": "エネルギー自動回復+20%。",
+        "four": "連携スキルか終結スキルを使うと、チーム全体の与ダメージが12秒間15%上昇する。同じパッシブ効果は重複しない。",
+        "checkedAt": "2026-12-07",
+        "source": "https://game8.jp/zenless/620458",
+        "summary": true
+      }
+    }
+  ]
+}
