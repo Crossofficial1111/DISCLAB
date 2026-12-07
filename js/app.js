@@ -146,7 +146,7 @@ async function requestCharacterDeletion(ids) {
     `${count}人の登録を削除しますか？`,
     '以下のキャラクターと、その6部位の厳選設定を削除します。',
     `この${count}人を削除`,
-    { danger: true, targets, detail: '削除から7日間は「データ・設定」の削除履歴から元に戻せます。7日後に履歴は自動削除され、復元できなくなります。以前の履歴は置き換えません。' }
+    { danger: true, targets, detail: '削除から7日間は「データ・設定」の削除履歴から元に戻せます。7日を過ぎると復元できません。期限切れの履歴は、画面を開いている間または次回アクセス時に整理されます。以前の履歴は置き換えません。' }
   );
   if (!accepted) return;
   try {
@@ -593,4 +593,5 @@ characterSorter = installCharacterSorter({
     } catch (error) { renderPage(); notify(error.message, true); return false; }
   }
 });
-init();
+// Also reject embedding if this module is loaded without the normal HTML guard.
+if (window.self === window.top) void init();

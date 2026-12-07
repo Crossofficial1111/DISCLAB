@@ -15,7 +15,7 @@ export function deletionTimeLeft(expires, now = Date.now()) {
 export function renderDeletionHistory(state, catalog, now = Date.now()) {
   const histories = state.deletionHistory.filter(history => !deletionExpired(history, now)).slice().reverse();
   const registered = new Set(state.chars.map(c => c.characterId));
-  return `<section class="panel data-panel deletion-history" id="deletion-history" aria-labelledby="deletion-history-title" tabindex="-1"><div class="history-heading"><h2 id="deletion-history-title">削除したデータを元に戻す</h2><span class="badge muted">${histories.length}件の履歴</span></div><p class="history-retention-note"><strong>削除から7日で履歴は自動削除され、元に戻せなくなります。</strong>通知を閉じても、期限内はここから復元できます。</p><p class="settings-help">日時は日本時間です。アプリを閉じている間に期限を迎えた履歴は、次回起動時に整理します。起動やバックアップの読み込みで期限は延長されません。</p>${histories.length ? `<div class="deletion-history-list">${histories.map((history, i) => {
+  return `<section class="panel data-panel deletion-history" id="deletion-history" aria-labelledby="deletion-history-title" tabindex="-1"><div class="history-heading"><h2 id="deletion-history-title">削除したデータを元に戻す</h2><span class="badge muted">${histories.length}件の履歴</span></div><p class="history-retention-note"><strong>削除から7日を過ぎると、ここから元に戻すことはできません。</strong>通知を閉じても、期限内はここから復元できます。</p><p class="settings-help">日時は日本時間です。期限切れの履歴は、画面を開いている間または次回アクセス時に整理します。サーバー上で7日後に自動削除する方式ではありません。起動やバックアップの読み込みで期限は延長されません。</p>${histories.length ? `<div class="deletion-history-list">${histories.map((history, i) => {
     const expires = deletionExpiresAt(history);
     const available = history.characters.filter(entry => !registered.has(entry.character.characterId)).length;
     const skipped = history.characters.length - available;

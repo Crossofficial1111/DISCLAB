@@ -74,7 +74,7 @@ export function installAccountUI(account, { pending = () => false, onError = () 
     }
     dialog.querySelector('.account-description').textContent = account.cloud && account.user
       ? `${account.user.user_metadata?.full_name || account.user.user_metadata?.name || 'ログイン中のアカウント'}で接続しています。同じDiscordアカウントでログインしたWeb・スマートフォン・専用アプリで厳選状況を共有します。端末内の以前のデータは、バックアップから取り込めます。`
-      : 'Discordでログインすると、アカウントごとに厳選状況を保存できます。端末内のデータは自動送信せず、ログイン後にバックアップから取り込みます。利用には管理者の許可が必要です。';
+      : 'Discordでログインすると自動登録され、アカウントごとに厳選状況を保存できます。Discordのメールアドレス・利用者ID・プロフィール情報を認証に使用し、厳選状況とともにSupabaseで管理します。管理者はこれらの情報を確認できます。アカウント識別・同期・問い合わせ対応に使用します。削除をご希望の場合は管理者へご連絡ください。Discordのパスワードは受け取りません。端末内の以前のデータは自動送信せず、ログイン後にバックアップから取り込みます。';
     dialog.querySelector('.account-message').textContent = message;
     dialog.querySelector('[data-login]').hidden = Boolean(account.user);
     dialog.querySelector('[data-logout]').hidden = !account.user;
