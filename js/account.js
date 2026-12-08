@@ -3,7 +3,7 @@ import { localAccessHeaders } from './local-access.js';
 
 export async function prepareAccount(config) {
   if (!config.enabled) return null;
-  const client = createCloudClient(config, sessionStorage);
+  const client = createCloudClient(config, sessionStorage, fetch, localStorage);
   const url = new URL(location.href);
   const code = url.searchParams.get('code');
   let authError = '';
@@ -16,7 +16,8 @@ export async function prepareAccount(config) {
     await client.finish(code); sessionStorage.setItem('zzz:save-mode', 'cloud');
   }
   } catch (error) { authError = error.message; }
-  const cloud = sessionStorage.getItem('zzz:save-mode') === 'cloud';
+  const savedMode = sessionStorage.getItem('zzz:save-mode') ?? localStorage.getItem('zzz:save-mode');
+  const cloud = savedMode === 'cloud' || (savedMode !== 'local' && client.hasSession());
   let user = null;
   try { user = cloud ? await client.user() : null; } catch (error) { authError = error.message; }
   return { client, user, cloud, authError };
@@ -32,23 +33,30 @@ export function installAccountUI(account, { pending = () => false, onError = () 
     if (!dialog) {
       dialog = document.createElement('dialog'); dialog.className = 'account-dialog';
       dialog.setAttribute('aria-labelledby', 'account-title');
-      dialog.innerHTML = '<h2 id="account-title">アカウント同期</h2><p class="account-description"></p><p class="account-message" role="status"></p><div class="account-actions"><button type="button" class="button primary" data-login>Discordでログイン</button><button type="button" class="button" data-local>端末内の保存に切り替える</button><button type="button" class="button" data-logout>ログアウト</button><button type="button" class="button" data-close>閉じる</button></div>';
+      dialog.innerHTML = '<h2 id="account-title">アカウント同期</h2><p class="account-description"></p><label class="account-remember"><input type="checkbox" data-remember><span>ログイン状態を保持する（この端末）</span></label><p class="settings-help">共有端末ではOFFにしてください。認証が失効した場合は再ログインが必要です。</p><p class="account-message" role="status"></p><div class="account-actions"><button type="button" class="button primary" data-login>Discordでログイン</button><button type="button" class="button" data-local>端末内の保存に切り替える</button><button type="button" class="button" data-logout>ログアウト</button><button type="button" class="button" data-close>閉じる</button></div>';
+      dialog.querySelector('[data-remember]').onchange = event => {
+        try { account.client.setKeepLogin(event.target.checked); }
+        catch (error) { show(error.message); }
+      };
       document.body.append(dialog);
       dialog.querySelector('[data-close]').onclick = () => dialog.close();
       dialog.querySelector('[data-local]').onclick = () => {
         if (pending()) { show('未送信の変更があります。先にバックアップを保存してください。'); return; }
-        sessionStorage.setItem('zzz:save-mode', 'local'); location.reload();
+        sessionStorage.setItem('zzz:save-mode', 'local'); localStorage.setItem('zzz:save-mode', 'local'); location.reload();
       };
       dialog.querySelector('[data-logout]').onclick = async () => {
         if (pending()) { show('未送信の変更があります。先にバックアップを保存してください。'); return; }
-        try { await account.client.logout(); sessionStorage.removeItem('zzz:save-mode'); location.reload(); }
-        catch { location.reload(); }
+        try { await account.client.logout(); }
+        catch { /* Local credentials are removed by the client even if offline. */ }
+        finally { sessionStorage.removeItem('zzz:save-mode'); localStorage.removeItem('zzz:save-mode'); location.reload(); }
       };
       dialog.querySelector('[data-login]').onclick = async event => {
         if (pending()) { show('保存が終わってからログインしてください。'); return; }
         event.target.disabled = true;
         try {
           sessionStorage.setItem('zzz:save-mode', 'cloud');
+          localStorage.setItem('zzz:save-mode', 'cloud');
+          if (account.client.hasSession()) { location.reload(); return; }
           if (window.zzzDesktop) {
             const flow = crypto.randomUUID();
             const response = await fetch('/api/auth', { method: 'PUT', headers: { ...localAccessHeaders(), 'Content-Type': 'application/json', 'X-ZZZ-Auth': '1' }, body: JSON.stringify({ flow }) });
@@ -77,6 +85,7 @@ export function installAccountUI(account, { pending = () => false, onError = () 
       ? `${account.user.user_metadata?.full_name || account.user.user_metadata?.name || 'ログイン中のアカウント'}で接続しています。同じDiscordアカウントでログインしたWeb・スマートフォン・専用アプリで厳選状況を共有します。端末内の以前のデータは、バックアップから取り込めます。`
       : 'Discordでログインすると自動登録され、アカウントごとに厳選状況を保存できます。Discordのメールアドレス・利用者ID・プロフィール情報を認証に使用し、厳選状況とともにSupabaseで管理します。管理者はこれらの情報を確認できます。アカウント識別・同期・問い合わせ対応に使用します。削除をご希望の場合は管理者へご連絡ください。Discordのパスワードは受け取りません。端末内の以前のデータは自動送信せず、ログイン後にバックアップから取り込みます。';
     dialog.querySelector('.account-message').textContent = message;
+    dialog.querySelector('[data-remember]').checked = account.client.keepsLogin();
     dialog.querySelector('[data-login]').hidden = Boolean(account.user);
     dialog.querySelector('[data-logout]').hidden = !account.user;
     dialog.querySelector('[data-local]').hidden = !account.cloud;

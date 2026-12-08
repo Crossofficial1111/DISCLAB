@@ -2248,4 +2248,6 @@ dialog.stage-details-dialog { width:min(800px,calc(100vw - 36px)); max-width:800
 .account-description,.account-message { line-height:1.8; overflow-wrap:anywhere; }
 .account-actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
 .account-actions .button { min-height:44px; flex:1 1 180px; }
+.account-remember { display:flex; align-items:center; gap:10px; margin-top:16px; cursor:pointer; }
+.account-remember input[type="checkbox"] { width:18px; height:18px; padding:0; margin:0; flex:0 0 18px; }
 [hidden] { display:none!important; }
