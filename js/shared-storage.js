@@ -1,4 +1,5 @@
 import { STORAGE_KEY, LEGACY_KEY, PREVIOUS_KEY, loadState } from './storage.js';
+import { localAccessHeaders } from './local-access.js';
 
 const keys = [STORAGE_KEY, LEGACY_KEY, PREVIOUS_KEY];
 
@@ -7,10 +8,10 @@ const keys = [STORAGE_KEY, LEGACY_KEY, PREVIOUS_KEY];
 export async function connectStorage(local, catalog, { changed, status, failed }, fetcher = fetch) {
   const request = async (method = 'GET', body) => {
     const response = await fetcher('/api/state', { method, cache: 'no-store', signal: AbortSignal.timeout(5000),
-      headers: body ? { 'Content-Type': 'application/json', 'X-ZZZ-State': '1' } : {},
+      headers: { ...localAccessHeaders(), ...(body ? { 'Content-Type': 'application/json', 'X-ZZZ-State': '1' } : {}) },
       body: body ? JSON.stringify(body) : undefined });
     if (!response.ok) {
-      const error = new Error(response.status === 409 ? '別の画面で先に保存されました。手元の変更をバックアップし、再読み込みしてください。' : `共有保存に接続できません (${response.status})。バックアップ後に再読み込みしてください。`);
+      const error = new Error(response.status === 401 ? 'PC内の接続認証が必要です。起動中のZZZ DISC LABのメニューから「ブラウザで開く」を選ぶか、専用アプリを開き直してください。' : response.status === 409 ? '別の画面で先に保存されました。手元の変更をバックアップし、再読み込みしてください。' : `共有保存に接続できません (${response.status})。バックアップ後に再読み込みしてください。`);
       error.status = response.status; throw error;
     }
     return response.json();

@@ -1,4 +1,5 @@
 import { createCloudClient } from './cloud-client.js';
+import { localAccessHeaders } from './local-access.js';
 
 export async function prepareAccount(config) {
   if (!config.enabled) return null;
@@ -50,7 +51,7 @@ export function installAccountUI(account, { pending = () => false, onError = () 
           sessionStorage.setItem('zzz:save-mode', 'cloud');
           if (window.zzzDesktop) {
             const flow = crypto.randomUUID();
-            const response = await fetch('/api/auth', { method: 'PUT', headers: { 'Content-Type': 'application/json', 'X-ZZZ-Auth': '1' }, body: JSON.stringify({ flow }) });
+            const response = await fetch('/api/auth', { method: 'PUT', headers: { ...localAccessHeaders(), 'Content-Type': 'application/json', 'X-ZZZ-Auth': '1' }, body: JSON.stringify({ flow }) });
             if (!response.ok) throw Error('専用アプリを更新してからログインしてください。');
             const redirect = new URL('auth-callback', location.href); redirect.search = new URLSearchParams({ flow }); redirect.hash = '';
             const authorize = await account.client.begin(redirect.href);
@@ -59,7 +60,7 @@ export function installAccountUI(account, { pending = () => false, onError = () 
             const deadline = Date.now() + 600000;
             while (Date.now() < deadline && dialog.open) {
               await new Promise(resolve => setTimeout(resolve, 1200));
-              const check = await fetch(`/api/auth?flow=${encodeURIComponent(flow)}`, { cache: 'no-store', headers: { 'X-ZZZ-Auth': '1' } });
+              const check = await fetch(`/api/auth?flow=${encodeURIComponent(flow)}`, { cache: 'no-store', headers: { ...localAccessHeaders(), 'X-ZZZ-Auth': '1' } });
               if (!check.ok) throw Error('ログインをやり直してください。');
               const result = await check.json();
               if (result.code) { await account.client.finish(result.code); location.reload(); return; }

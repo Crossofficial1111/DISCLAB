@@ -12,7 +12,7 @@ export function createCloudClient(config, sessionStore, fetcher = fetch) {
       body: body ? JSON.stringify(body) : undefined });
     const data = await response.json().catch(() => null);
     if (!response.ok) {
-      const error = Error(data?.code === '40001' ? '別の画面で先に保存されました。バックアップしてから再読み込みしてください。' : response.status === 401 ? 'ログインの有効期限が切れました。バックアップしてから再ログインしてください。' : 'アカウントへの接続に失敗しました。接続状態と利用許可を確認してください。');
+      const error = Error(data?.message === 'Save rate limit' ? '短時間の保存回数が上限に達しました。変更は手元に保持しています。バックアップを保存し、1分以上待ってからサーバーの状態を読み直してください。' : data?.code === '40001' ? '別の画面で先に保存されました。バックアップしてから再読み込みしてください。' : response.status === 401 ? 'ログインの有効期限が切れました。バックアップしてから再ログインしてください。' : response.status === 403 ? 'メンテナンスまたは利用制限により保存先に接続できません。未送信の変更がある場合はバックアップを保存してください。' : 'アカウントへの接続に失敗しました。接続状態と利用許可を確認してください。');
       error.status = response.status; error.code = data?.code; throw error;
     }
     return data;

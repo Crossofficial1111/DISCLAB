@@ -1,4 +1,5 @@
 import { prepareAccount, installAccountUI } from './account.js';
+import { initializeLocalAccess, localAccessHeaders } from './local-access.js';
 import { connectCloudStorage } from './cloud-storage.js';
 import { openStageDetails } from './stage-details.js';
 import { CLOSE_ICON } from './ui-icons.js';
@@ -412,8 +413,9 @@ document.addEventListener('click', async event => {
       let importSource = localStorage;
       if (account?.cloud && !publicMode) {
         try {
-          const response = await fetch('/api/state', { cache: 'no-store' });
-          if (response.ok) { const previous = await response.json(); if (previous.values) importSource = { getItem: key => previous.values[key] ?? null, setItem() {} }; }
+          const response = await fetch('/api/state', { cache: 'no-store', headers: localAccessHeaders() });
+          if (!response.ok) throw Error('Local import unavailable');
+          const previous = await response.json(); if (previous.values) importSource = { getItem: key => previous.values[key] ?? null, setItem() {} };
         } catch { notify('以前の端末データを確認できません。バックアップから復元してください。', true); break; }
       }
       const old = loadState(importSource, catalog);
@@ -532,6 +534,7 @@ window.addEventListener('storage', event => {
 
 async function init() {
   try {
+    initializeLocalAccess();
     const files = ['characters', 'discs', 'stages', 'rules', 'sources', 'legacy-config'];
     const data = await Promise.all(files.map(async name => { const response = await fetch(`data/${name}.json`); if (!response.ok) throw new Error(`${name}.json (${response.status})`); return response.json(); }));
     catalog = { characters: data[0].characters, excluded: data[0].excluded ?? [], discs: data[1].discs, stages: data[2].stages, rules: data[3], sources: data[4], legacyConfig: data[5].config, version: data[0].version, checkedAt: data[0].checkedAt };
