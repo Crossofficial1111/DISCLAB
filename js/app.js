@@ -1,5 +1,6 @@
 import { prepareAccount, installAccountUI } from './account.js';
 import { initializeLocalAccess, localAccessHeaders } from './local-access.js';
+import { installCharacterPickerFocus } from './character-picker.js';
 import { connectCloudStorage } from './cloud-storage.js';
 import { openStageDetails } from './stage-details.js';
 import { CLOSE_ICON } from './ui-icons.js';
@@ -237,7 +238,7 @@ function renderDashboard() {
 
 function picker() {
   const chosen = character(chosenId);
-  return `<div class="picker" id="picker"><button id="pick" class="button picker-trigger" aria-expanded="false" aria-controls="pickmenu" aria-haspopup="dialog">${chosen ? portrait(chosen) + esc(chosen.name) : '<span aria-hidden="true">♙</span> キャラクターを選択'}<span class="arrow" aria-hidden="true">⌄</span></button><div id="pickmenu" class="picker-menu" role="dialog" aria-label="キャラクター選択" hidden><input id="character-search" type="search" placeholder="名前・別名で検索…" aria-label="キャラクターを検索" autocomplete="off"><div class="picklist" id="picklist"></div></div></div>`;
+  return `<div class="picker" id="picker"><button id="pick" class="button picker-trigger" aria-expanded="false" aria-controls="pickmenu" aria-haspopup="dialog" ${blocked ? 'disabled' : ''}>${chosen ? portrait(chosen) + esc(chosen.name) : '<span aria-hidden="true">♙</span> キャラクターを選択'}<span class="arrow" aria-hidden="true">⌄</span></button><div id="pickmenu" class="picker-menu" role="dialog" aria-label="キャラクター選択" hidden><input id="character-search" type="search" placeholder="名前・別名で検索…" aria-label="キャラクターを検索" autocomplete="off"><div class="picklist" id="picklist"></div></div></div>`;
 }
 function renderCharacterTabs() {
   const chars = visibleCharacters();
@@ -388,9 +389,12 @@ document.addEventListener('click', async event => {
   if (target.dataset.pickAgent) { chosenId = target.dataset.pickAgent; renderPage(); $('add-character').focus(); return; }
   if (target.id === 'add-character') {
     if (!chosenId || state.chars.some(c => c.characterId === chosenId)) return;
-    const next = structuredClone(state); next.chars.push(createCharacter(chosenId, catalog.rules)); selectedId = chosenId;
-    const previousChoice = chosenId; chosenId = '';
-    if (!commit(next, { message: 'キャラクターを登録しました。' })) chosenId = previousChoice;
+    const next = structuredClone(state); next.chars.push(createCharacter(chosenId, catalog.rules));
+    const previousId = selectedId; selectedId = chosenId;
+    if (commit(next, { render: false, requireSave: true, message: 'キャラクターを登録しました。' })) {
+      chosenId = ''; registeredQuery = ''; clearDeletionSelection();
+    } else selectedId = previousId;
+    renderPage();
     return;
   }
   if (target.dataset.selectAgent || target.dataset.openAgent) { selectedId = target.dataset.selectAgent || target.dataset.openAgent; if (activeView !== 'characters') location.hash = 'characters'; else renderPage(); return; }
@@ -517,13 +521,11 @@ document.addEventListener('keydown', event => {
   if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
     event.preventDefault(); const buttons = [...$('picklist').querySelectorAll('button:not(:disabled)')];
     const index = buttons.indexOf(document.activeElement), delta = event.key === 'ArrowDown' ? 1 : -1;
-    buttons[(index + delta + buttons.length) % buttons.length]?.focus();
+    const next = index < 0 ? (delta > 0 ? 0 : buttons.length - 1) : (index + delta + buttons.length) % buttons.length;
+    buttons[next]?.focus();
   }
-  if (event.key === 'Tab') { queueMicrotask(() => { if (!document.activeElement?.closest('#pickmenu')) closePicker(); }); }
 });
-document.addEventListener('focusout', event => {
-  if (event.target.closest('#pickmenu') && !event.relatedTarget?.closest('#picker')) closePicker();
-});
+installCharacterPickerFocus(document, closePicker);
 window.addEventListener('hashchange', () => { if (catalog) { registeredQuery = ''; clearDeletionSelection(); renderPage(); window.scrollTo(0, 0); $('main').focus({ preventScroll: true }); } });
 window.addEventListener('storage', event => {
   if (sharedConnection?.shared || event.key !== STORAGE_KEY || !catalog) return;
