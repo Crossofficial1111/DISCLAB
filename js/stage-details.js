@@ -1,4 +1,4 @@
-import { CLOSE_ICON } from './ui-icons.js';
+import { CLOSE_ICON } from './ui-icons.js?v=6bd2a0de4f0d';
 
 export function openStageDetails(stage, catalog, opener) {
   let dialog = document.getElementById('stage-details-dialog');

@@ -1,5 +1,5 @@
-import { STORAGE_KEY, LEGACY_KEY, PREVIOUS_KEY, loadState } from './storage.js';
-import { localAccessHeaders } from './local-access.js';
+import { STORAGE_KEY, LEGACY_KEY, PREVIOUS_KEY, loadState } from './storage.js?v=6bd2a0de4f0d';
+import { localAccessHeaders } from './local-access.js?v=6bd2a0de4f0d';
 
 const keys = [STORAGE_KEY, LEGACY_KEY, PREVIOUS_KEY];
 

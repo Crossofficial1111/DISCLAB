@@ -1,5 +1,5 @@
-import { createCloudClient } from './cloud-client.js';
-import { localAccessHeaders } from './local-access.js';
+import { createCloudClient } from './cloud-client.js?v=6bd2a0de4f0d';
+import { localAccessHeaders } from './local-access.js?v=6bd2a0de4f0d';
 
 export async function prepareAccount(config) {
   if (!config.enabled) return null;

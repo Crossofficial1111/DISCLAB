@@ -1,4 +1,4 @@
-import { deletionExpiresAt, deletionExpired } from './history-retention.js';
+import { deletionExpiresAt, deletionExpired } from './history-retention.js?v=6bd2a0de4f0d';
 
 const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 const dateFormatter = new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });

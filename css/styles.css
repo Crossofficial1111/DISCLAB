@@ -1017,6 +1017,7 @@ textarea {
 }
 
 .pickitem {
+  touch-action:manipulation;
   display:flex;
   gap:11px;
   align-items:center;

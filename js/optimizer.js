@@ -1,4 +1,4 @@
-import { summarizeSetPlan } from './set-plan.js';
+import { summarizeSetPlan } from './set-plan.js?v=6bd2a0de4f0d';
 
 export function optimize(state, catalog) {
   const priorities = new Map(catalog.rules.priorities.map(p => [p.id, p.weight]));

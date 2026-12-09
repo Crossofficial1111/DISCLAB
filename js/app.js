@@ -1,19 +1,19 @@
-import { prepareAccount, installAccountUI } from './account.js';
-import { initializeLocalAccess, localAccessHeaders } from './local-access.js';
-import { installCharacterPickerFocus } from './character-picker.js';
-import { connectCloudStorage } from './cloud-storage.js';
-import { openStageDetails } from './stage-details.js';
-import { CLOSE_ICON } from './ui-icons.js';
-import { installCharacterSorter, reorderCharacters } from './character-sort.js';
-import { deletionExpiresAt, deletionExpired } from './history-retention.js';
-import { renderDeletionHistory, deletionTimeLeft, deletionDateLabel } from './deletion-history-view.js';
-import { summarizeSetPlan, PLAN_LAYOUTS } from './set-plan.js';
-import { openDiscPicker } from './disc-picker.js';
-import { connectStorage } from './shared-storage.js';
-import { createCharacter, createState, validateState, validateStages, readBackup } from './domain.js';
-import { optimize } from './optimizer.js';
-import { loadState, saveState, restoreState, backupPayload, STORAGE_KEY, LEGACY_KEY, PREVIOUS_KEY, purgeExpiredDeletionStorage } from './storage.js';
-import { deleteCharacters, undoCharacterDeletion } from './deletion.js';
+import { prepareAccount, installAccountUI } from './account.js?v=6bd2a0de4f0d';
+import { initializeLocalAccess, localAccessHeaders } from './local-access.js?v=6bd2a0de4f0d';
+import { installCharacterPicker } from './character-picker.js?v=6bd2a0de4f0d';
+import { connectCloudStorage } from './cloud-storage.js?v=6bd2a0de4f0d';
+import { openStageDetails } from './stage-details.js?v=6bd2a0de4f0d';
+import { CLOSE_ICON } from './ui-icons.js?v=6bd2a0de4f0d';
+import { installCharacterSorter, reorderCharacters } from './character-sort.js?v=6bd2a0de4f0d';
+import { deletionExpiresAt, deletionExpired } from './history-retention.js?v=6bd2a0de4f0d';
+import { renderDeletionHistory, deletionTimeLeft, deletionDateLabel } from './deletion-history-view.js?v=6bd2a0de4f0d';
+import { summarizeSetPlan, PLAN_LAYOUTS } from './set-plan.js?v=6bd2a0de4f0d';
+import { openDiscPicker } from './disc-picker.js?v=6bd2a0de4f0d';
+import { connectStorage } from './shared-storage.js?v=6bd2a0de4f0d';
+import { createCharacter, createState, validateState, validateStages, readBackup } from './domain.js?v=6bd2a0de4f0d';
+import { optimize } from './optimizer.js?v=6bd2a0de4f0d';
+import { loadState, saveState, restoreState, backupPayload, STORAGE_KEY, LEGACY_KEY, PREVIOUS_KEY, purgeExpiredDeletionStorage } from './storage.js?v=6bd2a0de4f0d';
+import { deleteCharacters, undoCharacterDeletion } from './deletion.js?v=6bd2a0de4f0d';
 
 const publicMode = document.querySelector('meta[name=zzz-deployment]')?.content === 'public';
 let storage = localStorage, sharedConnection, characterSorter, account, accountUI;
@@ -325,6 +325,10 @@ function updatePickerList() {
   $('picklist').innerHTML = agents.length ? agents.map(c => `<button class="pickitem" data-pick-agent="${c.id}">${portrait(c)}<span>${esc(c.name)}</span><small>${esc(c.rarity)}級</small></button>`).join('') : `<p class="picker-empty">${available.length ? '未登録のキャラクターに該当するものはありません。' : 'すべてのキャラクターを登録済みです。'}</p>`;
 }
 function closePicker(returnFocus = false) { if (!$('pickmenu')) return; $('pickmenu').hidden = true; $('pick').setAttribute('aria-expanded', 'false'); if (returnFocus) $('pick').focus(); }
+function chooseCharacter(id) {
+  if (blocked || !character(id) || state.chars.some(c => c.characterId === id)) return;
+  chosenId = id; renderPage(); $('add-character').focus({ preventScroll: true });
+}
 function downloadJSON(payload, filename) {
   const url = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }));
   const a = document.createElement('a'); a.href = url; a.download = filename; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000);
@@ -385,8 +389,8 @@ document.addEventListener('click', async event => {
     document.getElementById(focusId)?.focus();
     return;
   }
-  if (target.id === 'pick') { const menu = $('pickmenu'); menu.hidden = !menu.hidden; target.setAttribute('aria-expanded', String(!menu.hidden)); if (!menu.hidden) { updatePickerList(); $('character-search').focus(); } return; }
-  if (target.dataset.pickAgent) { chosenId = target.dataset.pickAgent; renderPage(); $('add-character').focus(); return; }
+  if (target.id === 'pick') { const menu = $('pickmenu'); menu.hidden = !menu.hidden; target.setAttribute('aria-expanded', String(!menu.hidden)); if (!menu.hidden) { updatePickerList(); if (matchMedia('(pointer: fine) and (hover: hover)').matches) $('character-search').focus(); } return; }
+  if (target.dataset.pickAgent) { chooseCharacter(target.dataset.pickAgent); return; }
   if (target.id === 'add-character') {
     if (!chosenId || state.chars.some(c => c.characterId === chosenId)) return;
     const next = structuredClone(state); next.chars.push(createCharacter(chosenId, catalog.rules));
@@ -525,7 +529,7 @@ document.addEventListener('keydown', event => {
     buttons[next]?.focus();
   }
 });
-installCharacterPickerFocus(document, closePicker);
+installCharacterPicker(document, { close: closePicker, choose: chooseCharacter });
 window.addEventListener('hashchange', () => { if (catalog) { registeredQuery = ''; clearDeletionSelection(); renderPage(); window.scrollTo(0, 0); $('main').focus({ preventScroll: true }); } });
 window.addEventListener('storage', event => {
   if (sharedConnection?.shared || event.key !== STORAGE_KEY || !catalog) return;

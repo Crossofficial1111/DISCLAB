@@ -1,5 +1,5 @@
-import { validateState } from './domain.js';
-import { deletionExpired, MAX_DELETION_HISTORY } from './history-retention.js';
+import { validateState } from './domain.js?v=6bd2a0de4f0d';
+import { deletionExpired, MAX_DELETION_HISTORY } from './history-retention.js?v=6bd2a0de4f0d';
 
 /** Keep independent batches for seven days; never evict a recoverable deletion. */
 export function deleteCharacters(state, ids, catalog, deletedAt = new Date().toISOString()) {
